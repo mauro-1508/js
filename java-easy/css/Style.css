@@ -1,0 +1,31 @@
+ body {
+     background: #f4f4f9 url("../img/easy.jpg") no-repeat center center fixed;
+     background-size: cover;
+ }
+
+ .card {
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .card:hover {
+     transform: translateY(-10px);
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+ }
+
+ .btn-dark {
+     background-color: #333;
+     border-color: #444;
+ }
+
+ .btn-dark:hover {
+     background-color: #555;
+     border-color: #666;
+ }
+
+ h1 {
+     color: #fff;
+ }
+
+ .card-header {
+     background-color: #444;
+ }

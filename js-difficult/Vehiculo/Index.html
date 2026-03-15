@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Vehículos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+
+    <div class="container py-5">
+        <div class="row">
+            <!-- Card para mostrar vehículos (izquierda) -->
+            <div class="col-lg-6">
+                <div class="card" style="width: 100%;">
+                    <div class="card-body">
+                        <h1 class="text-center mb-4">Estado de Vehículos</h1>
+                        <h3 class="mt-4">Vehículos Registrados:</h3>
+
+                        <!-- Tabla para mostrar productos -->
+                        <table class="table table-bordered mt-3">
+                            <thead>
+                                <tr>
+                                    <th>Vehículo</th>
+                                    <th>Velocidad</th>
+                                    <th>Acción</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tabla-vehiculos"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card para agregar vehículos (derecha) -->
+            <div class="col-lg-6">
+                <div class="card" style="width: 100%;">
+                    <div class="card-body">
+                        <h1 class="text-center mb-4">Agregar Vehículo</h1>
+
+                        <!-- Formulario para agregar vehículos -->
+                        <form id="form-vehiculo">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre del Vehículo:</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                            <button type="submit" class="btn btn-dark w-100">Agregar Vehículo</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/Script.js"></script>
+</body>
+</html>
